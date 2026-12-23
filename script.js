@@ -1,8 +1,1 @@
-document.addEventListener("DOMContentLoaded",()=>{
- const toggle=document.querySelector(".menu-toggle");
- const nav=document.querySelector(".nav");
- if(toggle&&nav) toggle.addEventListener("click",()=>{
-  const open=nav.classList.toggle("open");
-  toggle.setAttribute("aria-expanded",String(open));
- });
-});
+const catalog=document.getElementById('catalog'),search=document.getElementById('search'),count=document.getElementById('count');function render(){const q=(search.value||'').toLowerCase().trim(),items=window.ABHYUDAY_ITEMS.filter(x=>(x.title+' '+x.pages+' '+x.id).toLowerCase().includes(q));count.textContent=items.length+' of '+window.ABHYUDAY_ITEMS.length+' sections';catalog.innerHTML=items.map((x,i)=>`<a class="item" href="article.html?id=${encodeURIComponent(x.id)}"><span class="item-no">${String(i+1).padStart(2,'0')}</span><span class="item-main"><b>${x.title}</b><small>${x.pages}</small></span><span class="item-arrow">↗</span></a>`).join('')||'<p class="empty">No matching contribution. Try a page number.</p>'}search.addEventListener('input',render);render();
