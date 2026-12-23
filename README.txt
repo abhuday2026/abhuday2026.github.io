@@ -1,47 +1,36 @@
-ABHYUDAY 2026 — WEBSITE STARTER
+ABHYUDAY — GOLDEN JUBILEE SOUVENIR WEBSITE
+No. 1 Betanipam LP School · 1976–2026
 
-Files:
-- index.html : homepage
-- style.css  : colours, layout and responsive design
-- script.js  : small-screen navigation
-- assets/    : put your images here
+This is one complete website (not two websites).
 
-ADD YOUR THREE IMAGE FILES
-Copy these files into the assets folder, keeping the exact spelling:
-  Abhday-p1.jpg
-  Abhday-p2.jpg
-  logo.png
+Included:
+- index.html: homepage, book details, topic navigation, volumes and original-page preview
+- reader.html: in-site PDF reader for either volume
+- style.css and script.js: responsive design and navigation
+- assets/books/Abhyuday-1.pdf: original PDF pages 1–100
+- assets/books/Abhyuday-2.pdf: original PDF pages 101–248
+- assets/*.webp: original supplied cover and souvenir page artwork
+- gallery/: original-page gallery
 
-The homepage expects those exact filenames. The first image is used as the cover;
-the second is used as the contents page; logo.png appears in the header and browser tab.
+LOCAL PREVIEW
+1. Extract the ZIP.
+2. Open Terminal and cd into the extracted abhyuday_option_b folder.
+3. Run: python3 -m http.server 8000
+4. Visit: http://localhost:8000
 
-PREVIEW LOCALLY
-1. Open Terminal and cd into this folder.
-2. Run:  python3 -m http.server 8000
-3. Open: http://localhost:8000
-
-PUBLISH TO GITHUB
-After you have previewed the page and added the images, from this folder run:
-
-  git init
-  git branch -M main
-  git remote add origin https://github.com/abhuday2026/abhuday2026.github.io.git
+PUBLISH TO GITHUB PAGES
+From this folder, if the remote is already configured:
   git add .
-  git commit -m "Create Abhyuday Golden Jubilee website"
-  git push -u origin main
+  git commit -m "Publish complete Abhyuday Golden Jubilee website"
+  git push
 
-If Git says a remote named origin already exists, inspect it with:
-  git remote -v
-Do not overwrite it until you confirm it points to the intended repository.
+If this is a fresh local repository, configure the remote to:
+  https://github.com/abhuday2026/abhuday2026.github.io.git
+Then enable GitHub Pages from Settings > Pages, branch main, folder /(root).
+Website URL: https://abhuday2026.github.io/
 
-Then on GitHub:
-1. Open the repository Settings → Pages.
-2. Under Build and deployment, choose "Deploy from a branch".
-3. Select branch "main" and folder "/ (root)", then Save.
-4. Wait for the Pages deployment to finish.
+PDF FILES
+The source PDF had 248 pages. It has been split at the requested boundary: pages 1–100 and pages 101–248. Both files are below 100 MB.
 
-Your site will be:
-  https://abhuday2026.github.io/
-
-This is a starter homepage. Add actual school history, messages, contents and articles
-only when the approved text and photographs are ready.
+CONTENT NOTE
+Publication/editor/publisher/printer details are taken from the source PDF's opening page. The homepage uses thematic navigation labels; it does not claim that these are a verbatim transcription of a printed contents page.
