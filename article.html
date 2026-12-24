@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Read an original contribution from the Abhyuday Golden Jubilee souvenir.">
   <title>Read | অভ্যুদয়</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
 <body class="reader-body">
   <header class="topbar">
@@ -23,14 +23,26 @@
       <p id="reader-pages" class="muted"></p>
       <div class="reader-actions">
         <a id="download" class="primary" download>Download this PDF ↓</a>
-        <a id="open-pdf" class="text-link" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
+        <a id="open-pdf" class="text-link" target="_blank" rel="noopener">Open PDF in app / new tab ↗</a>
         <a class="text-link" href="index.html#contents">Back to contents</a>
       </div>
     </div>
+    <section id="mobile-pdf" class="mobile-pdf" aria-label="Mobile PDF reader" hidden>
+      <div class="mobile-pdf-controls">
+        <button id="previous-page" type="button">← Previous</button>
+        <span id="pdf-page-status" aria-live="polite">Loading PDF…</span>
+        <button id="next-page" type="button">Next →</button>
+      </div>
+      <div class="mobile-pdf-stage">
+        <canvas id="pdf-canvas" aria-label="Current PDF page"></canvas>
+      </div>
+      <p id="mobile-pdf-error" class="mobile-pdf-error" hidden>The inline preview could not load. Use “Open PDF in app / new tab” or download the PDF above.</p>
+    </section>
     <iframe id="pdf" title="Original souvenir article PDF"></iframe>
-    <p class="reader-help muted">If the PDF does not display on your device, use “Open PDF in a new tab” or download it above.</p>
+    <p class="reader-help muted">Read directly on this page, or open the PDF externally if you prefer your device’s PDF app.</p>
   </main>
   <script src="contents.js?v=4"></script>
-  <script src="reader.js?v=4"></script>
+  <script src="assets/pdfjs/pdf.min.js"></script>
+  <script src="reader.js?v=6"></script>
 </body>
 </html>
