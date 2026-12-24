@@ -88,3 +88,11 @@ body.pdf-fullscreen-open{overflow:hidden}
 .mobile-pdf:fullscreen,.mobile-pdf.mobile-fullscreen{position:fixed;inset:0;z-index:1000;width:100%;height:100%;margin:0;padding:12px;background:var(--cream);overflow-y:auto}
 .mobile-pdf:fullscreen .mobile-pdf-toolbar,.mobile-pdf.mobile-fullscreen .mobile-pdf-toolbar{position:sticky;top:0;z-index:2;padding:6px 0;background:var(--cream)}
 .mobile-pdf:fullscreen .mobile-pdf-stage,.mobile-pdf.mobile-fullscreen .mobile-pdf-stage{box-shadow:none}
+
+.mobile-pdf-display-controls{justify-content:space-between;align-items:center}
+.zoom-controls{display:flex;align-items:center;gap:8px}
+.zoom-controls button{width:32px;height:32px;border:1px solid var(--line);background:#fffaf2;color:var(--wine);font:18px Arial;line-height:1;cursor:pointer}
+.zoom-controls button:disabled{opacity:.4;cursor:default}
+#zoom-level{min-width:44px;color:var(--muted);font:11px Arial;text-align:center}
+.mobile-pdf-stage{touch-action:pan-x pan-y pinch-zoom;overscroll-behavior:contain}
+#pdf-canvas{max-width:none}

@@ -6,4 +6,4 @@ The catalog contains 116 PDF extracts in assets/books/, including 54 individual 
 
 The full 163 MB source PDF is not included because GitHub rejects individual Git files above 100 MiB.
 
-Mobile article pages use the included PDF.js 3.11.174 viewer to render pages directly in the website, with previous/next controls, full-screen reading, and options to open or download the original PDF. The PDF.js files and license are in assets/pdfjs/.
+Mobile article pages use the included PDF.js 3.11.174 viewer to render pages directly in the website, with previous/next controls, 75–250% zoom, full-screen reading, Facebook sharing, and options to open or download the original PDF. The PDF.js files and license are in assets/pdfjs/.

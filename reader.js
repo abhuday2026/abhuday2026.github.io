@@ -8,7 +8,7 @@ const mobileReader = document.getElementById('mobile-pdf');
 const fullscreenToggle = document.getElementById('fullscreen-toggle');
 
 function updateFullscreenControl() {
-  const expanded = document.fullscreenElement === mobileReader || mobileReader.classList.contains('mobile-fullscreen');
+  const expanded = mobileReader.classList.contains('mobile-fullscreen');
   const label = expanded ? 'Close full screen' : 'Full screen';
   fullscreenToggle.textContent = label;
   fullscreenToggle.setAttribute('aria-label', expanded ? 'Close full screen' : 'Open full screen');
@@ -21,23 +21,9 @@ function setFallbackFullscreen(open) {
   updateFullscreenControl();
 }
 
-fullscreenToggle.addEventListener('click', async () => {
-  if (document.fullscreenElement === mobileReader) {
-    await document.exitFullscreen();
-  } else if (mobileReader.classList.contains('mobile-fullscreen')) {
-    setFallbackFullscreen(false);
-  } else {
-    try {
-      if (!mobileReader.requestFullscreen) throw new Error('Fullscreen API unavailable');
-      await mobileReader.requestFullscreen();
-    } catch (error) {
-      setFallbackFullscreen(true);
-    }
-  }
-  updateFullscreenControl();
+fullscreenToggle.addEventListener('click', () => {
+  setFallbackFullscreen(!mobileReader.classList.contains('mobile-fullscreen'));
 });
-
-document.addEventListener('fullscreenchange', updateFullscreenControl);
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && mobileReader.classList.contains('mobile-fullscreen')) {
     setFallbackFullscreen(false);
@@ -51,11 +37,24 @@ async function initMobilePdf(file) {
   const canvas = document.getElementById('pdf-canvas');
   const stage = canvas.parentElement;
   const errorMessage = document.getElementById('mobile-pdf-error');
+  const zoomOut = document.getElementById('zoom-out');
+  const zoomIn = document.getElementById('zoom-in');
+  const zoomLabel = document.getElementById('zoom-level');
+  let currentPage = 1;
+  let zoomLevel = 1;
+
+  const updateZoomControls = () => {
+    zoomLabel.textContent = `${Math.round(zoomLevel * 100)}%`;
+    zoomOut.disabled = zoomLevel <= 0.75;
+    zoomIn.disabled = zoomLevel >= 2.5;
+  };
 
   const showError = () => {
     status.textContent = 'Preview unavailable';
     previous.disabled = true;
     next.disabled = true;
+    zoomOut.disabled = true;
+    zoomIn.disabled = true;
     canvas.hidden = true;
     errorMessage.hidden = false;
   };
@@ -64,22 +63,23 @@ async function initMobilePdf(file) {
     if (!window.pdfjsLib) throw new Error('PDF viewer unavailable');
     window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/pdfjs/pdf.worker.min.js';
     const pdf = await window.pdfjsLib.getDocument(file).promise;
-    let currentPage = 1;
 
     const renderPage = async () => {
       previous.disabled = true;
       next.disabled = true;
+      zoomOut.disabled = true;
+      zoomIn.disabled = true;
       status.textContent = `Loading page ${currentPage}…`;
 
       const page = await pdf.getPage(currentPage);
       const baseViewport = page.getViewport({ scale: 1 });
-      const cssScale = stage.clientWidth / baseViewport.width;
+      const cssScale = (stage.clientWidth / baseViewport.width) * zoomLevel;
       const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
       const viewport = page.getViewport({ scale: cssScale * pixelRatio });
 
       canvas.width = Math.floor(viewport.width);
       canvas.height = Math.floor(viewport.height);
-      canvas.style.width = '100%';
+      canvas.style.width = `${zoomLevel * 100}%`;
       canvas.style.height = 'auto';
 
       await page.render({
@@ -90,6 +90,7 @@ async function initMobilePdf(file) {
       status.textContent = `Page ${currentPage} of ${pdf.numPages}`;
       previous.disabled = currentPage === 1;
       next.disabled = currentPage === pdf.numPages;
+      updateZoomControls();
     };
 
     previous.addEventListener('click', () => {
@@ -106,6 +107,23 @@ async function initMobilePdf(file) {
       }
     });
 
+    zoomOut.addEventListener('click', () => {
+      if (zoomLevel > 0.75) {
+        zoomLevel = Math.max(0.75, zoomLevel - 0.25);
+        updateZoomControls();
+        renderPage().catch(showError);
+      }
+    });
+
+    zoomIn.addEventListener('click', () => {
+      if (zoomLevel < 2.5) {
+        zoomLevel = Math.min(2.5, zoomLevel + 0.25);
+        updateZoomControls();
+        renderPage().catch(showError);
+      }
+    });
+
+    updateZoomControls();
     await renderPage();
   } catch (error) {
     showError();
@@ -120,6 +138,7 @@ if (!item) {
   mobileReader.remove();
   document.getElementById('download').remove();
   document.getElementById('open-pdf').remove();
+  document.getElementById('share-facebook').remove();
   document.querySelector('.reader-help').remove();
 } else {
   const pageLabel = item.pageStart === item.pageEnd
@@ -136,6 +155,9 @@ if (!item) {
   download.href = item.file;
   download.setAttribute('download', `${item.id}.pdf`);
   document.getElementById('open-pdf').href = item.file;
+
+  const articleUrl = `https://abhuday2026.github.io/article.html?id=${encodeURIComponent(item.id)}`;
+  document.getElementById('share-facebook').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(articleUrl)}`;
 
   if (window.matchMedia('(max-width: 760px)').matches) {
     pdfFrame.hidden = true;

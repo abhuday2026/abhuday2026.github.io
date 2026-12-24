@@ -18,7 +18,7 @@ function render() {
 
   count.textContent = `${matches.length} of ${contributions.length} sections`;
   catalog.innerHTML = matches.map(({ item, number }) => `
-    <a class="item" href="article.html?v=8&id=${encodeURIComponent(item.id)}">
+    <a class="item" href="article.html?v=10&id=${encodeURIComponent(item.id)}">
       <span class="item-no">${String(number).padStart(2, '0')}</span>
       <span class="item-main">
         <b>${item.title}</b>
