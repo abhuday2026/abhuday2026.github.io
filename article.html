@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Read an original contribution from the Abhyuday Golden Jubilee souvenir.">
   <title>Read | অভ্যুদয়</title>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body class="reader-body">
   <header class="topbar">
@@ -28,10 +28,15 @@
       </div>
     </div>
     <section id="mobile-pdf" class="mobile-pdf" aria-label="Mobile PDF reader" hidden>
-      <div class="mobile-pdf-controls">
-        <button id="previous-page" type="button">← Previous</button>
-        <span id="pdf-page-status" aria-live="polite">Loading PDF…</span>
-        <button id="next-page" type="button">Next →</button>
+      <div class="mobile-pdf-toolbar">
+        <div class="mobile-pdf-controls">
+          <button id="previous-page" type="button">← Previous</button>
+          <span id="pdf-page-status" aria-live="polite">Loading PDF…</span>
+          <button id="next-page" type="button">Next →</button>
+        </div>
+        <div class="mobile-pdf-display-controls">
+          <button id="fullscreen-toggle" class="fullscreen-toggle" type="button" aria-label="Open full screen" aria-pressed="false">Full screen</button>
+        </div>
       </div>
       <div class="mobile-pdf-stage">
         <canvas id="pdf-canvas" aria-label="Current PDF page"></canvas>
@@ -41,8 +46,9 @@
     <iframe id="pdf" title="Original souvenir article PDF"></iframe>
     <p class="reader-help muted">Read directly on this page, or open the PDF externally if you prefer your device’s PDF app.</p>
   </main>
-  <script src="contents.js?v=4"></script>
+  <script src="contents.js?v=7"></script>
+  <script src="creative.js?v=1"></script>
   <script src="assets/pdfjs/pdf.min.js"></script>
-  <script src="reader.js?v=6"></script>
+  <script src="reader.js?v=8"></script>
 </body>
 </html>

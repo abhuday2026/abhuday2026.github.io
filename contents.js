@@ -22,10 +22,20 @@ window.ABHYUDAY_ITEMS = [
     "id": "article-02",
     "title": "জ্ঞান মন্দিৰৰ সন্ধানত",
     "author": "মঞ্জুৰাণী বৰা",
-    "pages": "Original PDF pages 27–30",
+    "pages": "Original PDF pages 27–27",
     "pageStart": 27,
-    "pageEnd": 30,
+    "pageEnd": 27,
     "file": "assets/books/article-02.pdf",
+    "kind": "article"
+  },
+  {
+    "id": "school-history-betanipam",
+    "title": "১নং বেতনিপাম প্ৰাথমিক বিদ্যালয়ৰ কিছু কথা আদিৰ পৰা বৰ্তমানলৈকে",
+    "author": "চন্দন দুৱৰা",
+    "pages": "Original PDF pages 28–30",
+    "pageStart": 28,
+    "pageEnd": 30,
+    "file": "assets/books/school-history-betanipam.pdf",
     "kind": "article"
   },
   {
@@ -112,9 +122,9 @@ window.ABHYUDAY_ITEMS = [
     "id": "article-11",
     "title": "গৰ্ভধাৰণৰ পৰা প্ৰসৱোত্তৰ কাললৈ নাৰীৰ মানসিক স্বাস্থ্য : মাতৃত্ব, পৰিচয় আৰু সামাজিক সহমৰ্মিতা",
     "author": "ড’ ভাগ্যত্ৰী শৰ্মা",
-    "pages": "Original PDF pages 57–63",
+    "pages": "Original PDF pages 57–62",
     "pageStart": 57,
-    "pageEnd": 63,
+    "pageEnd": 62,
     "file": "assets/books/article-11.pdf",
     "kind": "article"
   },
@@ -122,8 +132,8 @@ window.ABHYUDAY_ITEMS = [
     "id": "article-12",
     "title": "স্কীণৰ ভিতৰত হেৰাই যোৱা শৈশৱ",
     "author": "ড’ ৰঞ্জিত শইকীয়া",
-    "pages": "Original PDF pages 64–64",
-    "pageStart": 64,
+    "pages": "Original PDF pages 63–64",
+    "pageStart": 63,
     "pageEnd": 64,
     "file": "assets/books/article-12.pdf",
     "kind": "article"
@@ -352,9 +362,9 @@ window.ABHYUDAY_ITEMS = [
     "id": "article-35",
     "title": "শংকৰদেৱৰ সমাজ সংগঠনকামী আদৰ্শ : সাম্প্ৰতিক প্ৰাসংগিকতা",
     "author": "অতুল চন্দ্ৰ মহন্ত",
-    "pages": "Original PDF pages 147–149",
+    "pages": "Original PDF pages 147–148",
     "pageStart": 147,
-    "pageEnd": 149,
+    "pageEnd": 148,
     "file": "assets/books/article-35.pdf",
     "kind": "article"
   },
@@ -362,8 +372,8 @@ window.ABHYUDAY_ITEMS = [
     "id": "article-36",
     "title": "ড° ভূপেন হাজৰিকাৰ “এন্ধাৰ কাতিৰ নিশাতে, এখনি নৈৰে পাৰতে” শীৰ্ষক গীতৰ আলোচনা",
     "author": "দেৱকান্ত বৰুৱা",
-    "pages": "Original PDF pages 150–152",
-    "pageStart": 150,
+    "pages": "Original PDF pages 149–152",
+    "pageStart": 149,
     "pageEnd": 152,
     "file": "assets/books/article-36.pdf",
     "kind": "article"
@@ -492,10 +502,20 @@ window.ABHYUDAY_ITEMS = [
     "id": "article-49",
     "title": "গাইনদী আৰু অন্যান্য",
     "author": "হেমকান্ত দিহিঙীয়া",
-    "pages": "Original PDF pages 182–184",
+    "pages": "Original PDF pages 182–183",
     "pageStart": 182,
-    "pageEnd": 184,
+    "pageEnd": 183,
     "file": "assets/books/article-49.pdf",
+    "kind": "article"
+  },
+  {
+    "id": "dream-purpose-creativity",
+    "title": "সপোনৰ ঠিকনা বিচাৰি উদ্যমিতা আৰু সৃষ্টিশীলতাৰে...",
+    "author": "লখিন্দ্ৰ বৰপাত্ৰগোহাঁই",
+    "pages": "Original PDF pages 184–184",
+    "pageStart": 184,
+    "pageEnd": 184,
+    "file": "assets/books/dream-purpose-creativity.pdf",
     "kind": "article"
   },
   {
@@ -526,7 +546,19 @@ window.ABHYUDAY_ITEMS = [
     "pageStart": 188,
     "pageEnd": 188,
     "file": "assets/books/article-52.pdf",
-    "kind": "article"
+    "kind": "article",
+    "note": "Upper contribution"
+  },
+  {
+    "id": "homemaker-life-story",
+    "title": "মোৰ জীৱন কাহিনী (এগৰাকী গৃহিণীৰ জীৱন কাহিনীৰে)",
+    "author": "ক্ষীৰমা দুৱৰা বৰুৱা",
+    "pages": "Original PDF pages 188–188",
+    "pageStart": 188,
+    "pageEnd": 188,
+    "file": "assets/books/homemaker-life-story.pdf",
+    "kind": "article",
+    "note": "Lower contribution"
   },
   {
     "id": "article-53",
@@ -587,14 +619,5 @@ window.ABHYUDAY_ITEMS = [
     "pageEnd": 210,
     "file": "assets/books/article-58.pdf",
     "kind": "article"
-  },
-  {
-    "id": "poems-and-creative-contributions",
-    "title": "Poems and creative contributions",
-    "pages": "Original PDF pages 211–248",
-    "pageStart": 211,
-    "pageEnd": 248,
-    "file": "assets/books/poems-and-creative-contributions.pdf",
-    "kind": "poetry"
   }
 ];

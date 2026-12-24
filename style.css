@@ -80,3 +80,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 #pdf-canvas[hidden]{display:none}
 .mobile-pdf-error{padding:18px;background:#fffaf3;border:1px solid var(--line);color:var(--wine);font-size:13px}
 @media(min-width:761px){.mobile-pdf{display:none}}
+
+.mobile-pdf-display-controls{display:flex;justify-content:flex-end;margin-bottom:10px}
+.fullscreen-toggle{border:1px solid var(--line);background:#fffaf2;color:var(--wine);padding:8px 12px;font:11px Arial;cursor:pointer}
+.fullscreen-toggle[aria-pressed="true"]{background:var(--wine);color:#fffaf2;border-color:var(--wine)}
+body.pdf-fullscreen-open{overflow:hidden}
+.mobile-pdf:fullscreen,.mobile-pdf.mobile-fullscreen{position:fixed;inset:0;z-index:1000;width:100%;height:100%;margin:0;padding:12px;background:var(--cream);overflow-y:auto}
+.mobile-pdf:fullscreen .mobile-pdf-toolbar,.mobile-pdf.mobile-fullscreen .mobile-pdf-toolbar{position:sticky;top:0;z-index:2;padding:6px 0;background:var(--cream)}
+.mobile-pdf:fullscreen .mobile-pdf-stage,.mobile-pdf.mobile-fullscreen .mobile-pdf-stage{box-shadow:none}

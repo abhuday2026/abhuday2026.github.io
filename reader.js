@@ -5,6 +5,44 @@ const author = document.getElementById('reader-author');
 const pages = document.getElementById('reader-pages');
 const pdfFrame = document.getElementById('pdf');
 const mobileReader = document.getElementById('mobile-pdf');
+const fullscreenToggle = document.getElementById('fullscreen-toggle');
+
+function updateFullscreenControl() {
+  const expanded = document.fullscreenElement === mobileReader || mobileReader.classList.contains('mobile-fullscreen');
+  const label = expanded ? 'Close full screen' : 'Full screen';
+  fullscreenToggle.textContent = label;
+  fullscreenToggle.setAttribute('aria-label', expanded ? 'Close full screen' : 'Open full screen');
+  fullscreenToggle.setAttribute('aria-pressed', String(expanded));
+}
+
+function setFallbackFullscreen(open) {
+  mobileReader.classList.toggle('mobile-fullscreen', open);
+  document.body.classList.toggle('pdf-fullscreen-open', open);
+  updateFullscreenControl();
+}
+
+fullscreenToggle.addEventListener('click', async () => {
+  if (document.fullscreenElement === mobileReader) {
+    await document.exitFullscreen();
+  } else if (mobileReader.classList.contains('mobile-fullscreen')) {
+    setFallbackFullscreen(false);
+  } else {
+    try {
+      if (!mobileReader.requestFullscreen) throw new Error('Fullscreen API unavailable');
+      await mobileReader.requestFullscreen();
+    } catch (error) {
+      setFallbackFullscreen(true);
+    }
+  }
+  updateFullscreenControl();
+});
+
+document.addEventListener('fullscreenchange', updateFullscreenControl);
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && mobileReader.classList.contains('mobile-fullscreen')) {
+    setFallbackFullscreen(false);
+  }
+});
 
 async function initMobilePdf(file) {
   const previous = document.getElementById('previous-page');
@@ -84,9 +122,10 @@ if (!item) {
   document.getElementById('open-pdf').remove();
   document.querySelector('.reader-help').remove();
 } else {
-  const pageText = item.pageStart === item.pageEnd
+  const pageLabel = item.pageStart === item.pageEnd
     ? `Original PDF page ${item.pageStart}`
     : item.pages;
+  const pageText = item.note ? `${pageLabel} · ${item.note}` : pageLabel;
 
   document.title = `${item.title} | অভ্যুদয়`;
   title.textContent = item.title;

@@ -4,9 +4,10 @@ const count = document.getElementById('count');
 const contributions = window.ABHYUDAY_ITEMS || [];
 
 function pageLabel(item) {
-  return item.pageStart === item.pageEnd
+  const label = item.pageStart === item.pageEnd
     ? `Original PDF page ${item.pageStart}`
     : item.pages;
+  return item.note ? `${label} · ${item.note}` : label;
 }
 
 function render() {
@@ -17,7 +18,7 @@ function render() {
 
   count.textContent = `${matches.length} of ${contributions.length} sections`;
   catalog.innerHTML = matches.map(({ item, number }) => `
-    <a class="item" href="article.html?v=6&id=${encodeURIComponent(item.id)}">
+    <a class="item" href="article.html?v=8&id=${encodeURIComponent(item.id)}">
       <span class="item-no">${String(number).padStart(2, '0')}</span>
       <span class="item-main">
         <b>${item.title}</b>
