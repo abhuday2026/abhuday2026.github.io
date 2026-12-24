@@ -1,4 +1,4 @@
-window.ABHYUDAY_ITEMS=[
+window.ABHYUDAY_ITEMS = [
   {
     "id": "front-matter",
     "title": "Front matter and school committee",
@@ -10,7 +10,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-01",
-    "title": "Contribution 01",
+    "title": "সাপেখাটী ওৰফে ২নং বেতনিপাম গাঁৱৰ ইতিবৃত্ত",
+    "author": "তৰুণচন্দ্ৰ বৰুৱা",
     "pages": "Original PDF pages 23–26",
     "pageStart": 23,
     "pageEnd": 26,
@@ -19,7 +20,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-02",
-    "title": "Contribution 02",
+    "title": "জ্ঞান মন্দিৰৰ সন্ধানত",
+    "author": "মঞ্জুৰাণী বৰা",
     "pages": "Original PDF pages 27–30",
     "pageStart": 27,
     "pageEnd": 30,
@@ -28,7 +30,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-03",
-    "title": "Contribution 03",
+    "title": "মোৰ দৃষ্টিত ১নং বেতনিপাম প্ৰাথমিক বিদ্যালয়",
+    "author": "ৰতন বৰুৱা",
     "pages": "Original PDF pages 31–32",
     "pageStart": 31,
     "pageEnd": 32,
@@ -37,7 +40,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-04",
-    "title": "Contribution 04",
+    "title": "বিদ্যালয়ৰ চৌপাশৰ পৰিষ্কাৰ পৰিচ্ছন্নতা আৰু শৈক্ষিক পৰিৱেশ",
+    "author": "গকুল চন্দ্ৰ শইকীয়া",
     "pages": "Original PDF pages 33–34",
     "pageStart": 33,
     "pageEnd": 34,
@@ -46,7 +50,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-05",
-    "title": "Contribution 05",
+    "title": "শিক্ষা আৰু ৰাষ্ট্ৰীয় শিক্ষানীতি-২০২০ ৰ কিয়দংশ",
+    "author": "লেনিন জ্যোতি চুংক্ৰলং",
     "pages": "Original PDF pages 35–41",
     "pageStart": 35,
     "pageEnd": 41,
@@ -55,7 +60,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-06",
-    "title": "Contribution 06",
+    "title": "কল্পচিত্ৰত বকুলগুৰি এল.পি. স্কুল",
+    "author": "চিত্ৰ বৰগোহাঁই",
     "pages": "Original PDF pages 42–44",
     "pageStart": 42,
     "pageEnd": 44,
@@ -64,7 +70,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-07",
-    "title": "Contribution 07",
+    "title": "নাৰী : নিজেই নিজৰ পৰিচয়",
+    "author": "ড’ স্বাতী কিৰণ",
     "pages": "Original PDF pages 45–45",
     "pageStart": 45,
     "pageEnd": 45,
@@ -73,7 +80,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-08",
-    "title": "Contribution 08",
+    "title": "পৰিভ্ৰমী পক্ষীৰ উৎসৱস্থলী",
+    "author": "মৃদু পৱন চুতীয়া",
     "pages": "Original PDF pages 46–50",
     "pageStart": 46,
     "pageEnd": 50,
@@ -82,7 +90,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-09",
-    "title": "Contribution 09",
+    "title": "সুধাকণ্ঠ ড” ভূপেন হাজৰিকাৰ ল’ৰালি কাল",
+    "author": "ড’ গীতালী শইকীয়া",
     "pages": "Original PDF pages 51–54",
     "pageStart": 51,
     "pageEnd": 54,
@@ -91,7 +100,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-10",
-    "title": "Contribution 10",
+    "title": "নিজেই নিজৰ সুৰ হোৱাৰ সোপান",
+    "author": "ড’ ৰণদ্বীপ বড়া",
     "pages": "Original PDF pages 55–56",
     "pageStart": 55,
     "pageEnd": 56,
@@ -100,7 +110,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-11",
-    "title": "Contribution 11",
+    "title": "গৰ্ভধাৰণৰ পৰা প্ৰসৱোত্তৰ কাললৈ নাৰীৰ মানসিক স্বাস্থ্য : মাতৃত্ব, পৰিচয় আৰু সামাজিক সহমৰ্মিতা",
+    "author": "ড’ ভাগ্যত্ৰী শৰ্মা",
     "pages": "Original PDF pages 57–63",
     "pageStart": 57,
     "pageEnd": 63,
@@ -109,7 +120,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-12",
-    "title": "Contribution 12",
+    "title": "স্কীণৰ ভিতৰত হেৰাই যোৱা শৈশৱ",
+    "author": "ড’ ৰঞ্জিত শইকীয়া",
     "pages": "Original PDF pages 64–64",
     "pageStart": 64,
     "pageEnd": 64,
@@ -118,7 +130,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-13",
-    "title": "Contribution 13",
+    "title": "একবিংশ শতিকাৰ অসমীয়া সাহিত্য-সমালোচনাৰ নতুন প্ৰৱণতা আৰু তাত্ত্বিক পৰিৱৰ্তন",
+    "author": "বিনন্দ বৰুৱা",
     "pages": "Original PDF pages 65–71",
     "pageStart": 65,
     "pageEnd": 71,
@@ -127,7 +140,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-14",
-    "title": "Contribution 14",
+    "title": "আপুনি আপোনাৰ মগজুক বিশ্বাস কৰিব পাৰেনে? ভাগ্য, যুক্তি আৰু প্ৰমাণৰ এক বৈজ্ঞানিক প্ৰত্যাহ্বান",
+    "author": "ড’ ইন্দুকল্প দিহিঙীয়া",
     "pages": "Original PDF pages 72–76",
     "pageStart": 72,
     "pageEnd": 76,
@@ -136,7 +150,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-15",
-    "title": "Contribution 15",
+    "title": "নব্য ধাৰণাৰে শিক্ষা : প্ৰতিযোগিতাৰ পৰা প্ৰকৃতিৰ মাজলৈ (প্ৰিয় শিক্ষক, অভিভাৱক আৰু শিক্ষাৰ্থী সমীপেষু)",
+    "author": "মানস প্ৰতিম দত্ত",
     "pages": "Original PDF pages 77–84",
     "pageStart": 77,
     "pageEnd": 84,
@@ -145,7 +160,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-16",
-    "title": "Contribution 16",
+    "title": "উদ্ভিদ জগতৰ গোপন বিস্ময় : প্ৰাচীন জীৱাশ্মৰ পৰা ‘উড ৰাইড ৱেব’লৈকে — উদ্ভিদৰ আচৰণ, ৰাসায়নিক শক্তি, লোকবিশ্বাস আৰু অসমৰ বনৌষধিৰ মহিমা",
+    "author": "সিদ্ধাৰ্থ শইকীয়া",
     "pages": "Original PDF pages 85–90",
     "pageStart": 85,
     "pageEnd": 90,
@@ -154,7 +170,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-17",
-    "title": "Contribution 17",
+    "title": "ডিজিটেল যুগত শিশুৰ সুস্থ বিকাশ, পঠন অভ্যাস আৰু সামাজিক দায়িত্ব",
+    "author": "ড’ অভিজিত বৰা",
     "pages": "Original PDF pages 91–93",
     "pageStart": 91,
     "pageEnd": 93,
@@ -163,7 +180,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-18",
-    "title": "Contribution 18",
+    "title": "ছাত্ৰাৰস্থাত গ্ৰন্থ অধ্যয়নৰ প্ৰয়োজনীয়তা আৰু সামাজিক গ্ৰন্থ আন্দোলন",
+    "author": "ড’ বিনোদ কুমাৰ গগৈ",
     "pages": "Original PDF pages 94–97",
     "pageStart": 94,
     "pageEnd": 97,
@@ -172,7 +190,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-19",
-    "title": "Contribution 19",
+    "title": "শিশুৰ প্ৰতিভা বিকাশৰ বাবে প্ৰয়োজনীয় মাধ্যম",
+    "author": "বিজয়কান্ত কোঁৱৰ",
     "pages": "Original PDF pages 98–100",
     "pageStart": 98,
     "pageEnd": 100,
@@ -181,7 +200,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-20",
-    "title": "Contribution 20",
+    "title": "বিদ্যায়তনিক বিভাগত বিহু পাঠ্যক্ৰমৰ প্ৰয়োজনীয়তা",
+    "author": "বিমলা গগৈ",
     "pages": "Original PDF pages 101–103",
     "pageStart": 101,
     "pageEnd": 103,
@@ -190,7 +210,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-21",
-    "title": "Contribution 21",
+    "title": "গুৰুজনাৰ সুদূৰ প্ৰসাৰী দাৰ্শনিক চিন্তন, মাতৃভাষা শিক্ষা আৰু মাতৃভাষা শিক্ষাৰ উদ্দেশ্যাৱলী",
+    "author": "নীলকান্ত ফুকন",
     "pages": "Original PDF pages 104–107",
     "pageStart": 104,
     "pageEnd": 107,
@@ -199,7 +220,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-22",
-    "title": "Contribution 22",
+    "title": "শিশুৰ মনস্তত্ব আৰু সাম্প্ৰতিক সময়...",
+    "author": "নয়নমনি মহন্ত",
     "pages": "Original PDF pages 108–110",
     "pageStart": 108,
     "pageEnd": 110,
@@ -208,7 +230,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-23",
-    "title": "Contribution 23",
+    "title": "শিশুৰ নৈতিক চৰিত্ৰ গঠনত সমাজ আৰু অভিভাৱকৰ ভূমিকা",
+    "author": "কৃষ্ণ কান্ত শইকীয়া",
     "pages": "Original PDF pages 111–112",
     "pageStart": 111,
     "pageEnd": 112,
@@ -217,7 +240,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-24",
-    "title": "Contribution 24",
+    "title": "ড্ৰাগছৰ ভয়াবহতা আৰু শিশুসকলৰ বাবে ৰক্ষা কৱচ",
+    "author": "হিমাঙ্গী কোঁৱৰ",
     "pages": "Original PDF pages 113–115",
     "pageStart": 113,
     "pageEnd": 115,
@@ -226,7 +250,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-25",
-    "title": "Contribution 25",
+    "title": "সময়ৰ সোঁতত নৱ প্ৰজন্মৰ সাহিত্যচেতনা : আগ্ৰহ, অনুশীলন আৰু প্ৰত্যাহ্বান",
+    "author": "ড’ জোনালী বৰুৱা",
     "pages": "Original PDF pages 116–120",
     "pageStart": 116,
     "pageEnd": 120,
@@ -235,7 +260,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-26",
-    "title": "Contribution 26",
+    "title": "বৰ্তমান যুৱ সমাজ আৰু আমাৰ আকাংক্ষিত ভৱিষ্যত",
+    "author": "ড’ দেৱীনা পামেগাম পেণ্ড",
     "pages": "Original PDF pages 121–122",
     "pageStart": 121,
     "pageEnd": 122,
@@ -244,7 +270,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-27",
-    "title": "Contribution 27",
+    "title": "জুবিন গাৰ্গৰ সৃষ্টিশীল সাধনাৰ এক মূল্যায়ন",
+    "author": "ভাস্কৰজিৎ ফুকন",
     "pages": "Original PDF pages 123–128",
     "pageStart": 123,
     "pageEnd": 128,
@@ -253,7 +280,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-28",
-    "title": "Contribution 28",
+    "title": "মাধৱদেৱৰ ৰসময়ী নামঘোষাত আৱেগ আৰু বৰিবেকৰ বিলোকন",
+    "author": "অংকিত সন্দিকৈ",
     "pages": "Original PDF pages 129–132",
     "pageStart": 129,
     "pageEnd": 132,
@@ -262,7 +290,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-29",
-    "title": "Contribution 29",
+    "title": "অসমৰ পেছাদাৰী আৰু অপেছাদাৰী নাট্যধাৰা",
+    "author": "বিপ্লৱ বৰা",
     "pages": "Original PDF pages 133–135",
     "pageStart": 133,
     "pageEnd": 135,
@@ -271,7 +300,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-30",
-    "title": "Contribution 30",
+    "title": "শিক্ষক : ব্যক্তিত্ব আৰু প্ৰত্যাহ্বান",
+    "author": "অজিত ফুকন",
     "pages": "Original PDF pages 136–137",
     "pageStart": 136,
     "pageEnd": 137,
@@ -280,7 +310,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-31",
-    "title": "Contribution 31",
+    "title": "গুৰুজনাৰ সৃষ্টিৰাজি আৰু ভাওনা সংস্কৃতি : অতীতৰ সোণালী সুবাস আৰু বৰ্তমানৰ পৰিৱৰ্তিত প্ৰেক্ষাপট",
+    "author": "জিতু দত্ত",
     "pages": "Original PDF pages 138–139",
     "pageStart": 138,
     "pageEnd": 139,
@@ -289,7 +320,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-32",
-    "title": "Contribution 32",
+    "title": "দেশ বুলিলে নালাগে আদেশ",
+    "author": "অভিৰাজ দত্ত",
     "pages": "Original PDF pages 140–142",
     "pageStart": 140,
     "pageEnd": 142,
@@ -298,7 +330,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-33",
-    "title": "Contribution 33",
+    "title": "গ্ৰাম্য অঞ্চলত নাৰী সৱলীকৰণৰ প্ৰয়োজনীয়তা আৰু সমাজৰ গুৰুত্ব : এক সংক্ষিপ্ত অৱলোকন",
+    "author": "যোগ গগৈ",
     "pages": "Original PDF pages 143–144",
     "pageStart": 143,
     "pageEnd": 144,
@@ -307,7 +340,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-34",
-    "title": "Contribution 34",
+    "title": "অসমৰ সাধুকথা : সমাজ জীৱনত ইয়াৰ প্ৰভাৱ",
+    "author": "মেদিনী মোহন বৰুৱা",
     "pages": "Original PDF pages 145–146",
     "pageStart": 145,
     "pageEnd": 146,
@@ -316,7 +350,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-35",
-    "title": "Contribution 35",
+    "title": "শংকৰদেৱৰ সমাজ সংগঠনকামী আদৰ্শ : সাম্প্ৰতিক প্ৰাসংগিকতা",
+    "author": "অতুল চন্দ্ৰ মহন্ত",
     "pages": "Original PDF pages 147–149",
     "pageStart": 147,
     "pageEnd": 149,
@@ -325,7 +360,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-36",
-    "title": "Contribution 36",
+    "title": "ড° ভূপেন হাজৰিকাৰ “এন্ধাৰ কাতিৰ নিশাতে, এখনি নৈৰে পাৰতে” শীৰ্ষক গীতৰ আলোচনা",
+    "author": "দেৱকান্ত বৰুৱা",
     "pages": "Original PDF pages 150–152",
     "pageStart": 150,
     "pageEnd": 152,
@@ -334,7 +370,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-37",
-    "title": "Contribution 37",
+    "title": "কোন দিশে নৱ প্ৰজন্ম",
+    "author": "হিৰকজ্যোতি দিহিঙীয়া",
     "pages": "Original PDF pages 153–153",
     "pageStart": 153,
     "pageEnd": 153,
@@ -343,7 +380,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-38",
-    "title": "Contribution 38",
+    "title": "শিশুৰ সৰ্বাংগীন বিকাশত পিতৃ-মাতৃ আৰু বিদ্যালয়ৰ ভূমিকা",
+    "author": "বিকাশ শইকীয়া",
     "pages": "Original PDF pages 154–158",
     "pageStart": 154,
     "pageEnd": 158,
@@ -352,7 +390,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-39",
-    "title": "Contribution 39",
+    "title": "কিতাপ পঢ়াৰ গুৰুত্ব আৰু অপৰিহাৰ্যতা",
+    "author": "শুভাংশু শইকীয়া",
     "pages": "Original PDF pages 159–162",
     "pageStart": 159,
     "pageEnd": 162,
@@ -361,7 +400,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-40",
-    "title": "Contribution 40",
+    "title": "আকাশৰ তৰাবোৰৰ সৈতে কথা পাতো ব’লা!",
+    "author": "বিজয় শংকৰ দত্ত",
     "pages": "Original PDF pages 163–166",
     "pageStart": 163,
     "pageEnd": 166,
@@ -370,7 +410,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-41",
-    "title": "Contribution 41",
+    "title": "বিভিন্ন প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে ছাত্ৰ-ছাত্ৰীসকলৰ ন্যূনতম যোগ্যতা আৰু প্ৰাৰম্ভিক প্ৰস্তুতি",
+    "author": "নন্দন কিশোৰ বৰঠাকুৰ",
     "pages": "Original PDF pages 167–170",
     "pageStart": 167,
     "pageEnd": 170,
@@ -379,7 +420,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-42",
-    "title": "Contribution 42",
+    "title": "গাঁৱৰ অঞ্চলত স্বাস্থ্য সজাগতা",
+    "author": "গোলাপ চাংমাই",
     "pages": "Original PDF pages 171–171",
     "pageStart": 171,
     "pageEnd": 171,
@@ -388,7 +430,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-43",
-    "title": "Contribution 43",
+    "title": "সুকুমাৰ কলা আৰু মোৰ দৃষ্টিত শিশুৰ সৃষ্টিশীল বিকাশ",
+    "author": "মুনমী বুঢ়াগোহাঁই",
     "pages": "Original PDF pages 172–173",
     "pageStart": 172,
     "pageEnd": 173,
@@ -397,7 +440,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-44",
-    "title": "Contribution 44",
+    "title": "শিশুৰ ব্যক্তিত্ব গঠনত অভিভাৱকৰ ভূমিকা",
+    "author": "ৰূপামণি দিহিঙীয়া",
     "pages": "Original PDF pages 174–175",
     "pageStart": 174,
     "pageEnd": 175,
@@ -406,7 +450,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-45",
-    "title": "Contribution 45",
+    "title": "গ্ৰাম্যাঞ্চলত পুথিভঁৰালৰ আৱশ্যকতা",
+    "author": "অলিম্পীয়া বৰুৱা",
     "pages": "Original PDF pages 176–176",
     "pageStart": 176,
     "pageEnd": 176,
@@ -415,7 +460,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-46",
-    "title": "Contribution 46",
+    "title": "শিশুৰ সামগ্ৰিক ভাৰসাম্য বিকাশ : এক অৱলোকন",
+    "author": "উমেশ গগৈ",
     "pages": "Original PDF pages 177–177",
     "pageStart": 177,
     "pageEnd": 177,
@@ -424,7 +470,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-47",
-    "title": "Contribution 47",
+    "title": "ম’বাইলৰ আসক্তি আৰু শিশুৰ ওপৰত ইয়াৰ প্ৰভাৱ",
+    "author": "গিৰি চন্দন দিহিঙীয়া",
     "pages": "Original PDF pages 178–179",
     "pageStart": 178,
     "pageEnd": 179,
@@ -433,7 +480,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-48",
-    "title": "Contribution 48",
+    "title": "গিবন অভয়াৰণ্য আৰু গিবন",
+    "author": "অনুপমা গগৈ কোঁৱৰ",
     "pages": "Original PDF pages 180–181",
     "pageStart": 180,
     "pageEnd": 181,
@@ -442,7 +490,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-49",
-    "title": "Contribution 49",
+    "title": "গাইনদী আৰু অন্যান্য",
+    "author": "হেমকান্ত দিহিঙীয়া",
     "pages": "Original PDF pages 182–184",
     "pageStart": 182,
     "pageEnd": 184,
@@ -451,7 +500,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-50",
-    "title": "Contribution 50",
+    "title": "আমাৰ গাওঁ",
+    "author": "কপিল দিহিঙীয়া",
     "pages": "Original PDF pages 185–185",
     "pageStart": 185,
     "pageEnd": 185,
@@ -460,7 +510,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-51",
-    "title": "Contribution 51",
+    "title": "অতীতক ৰোমন্থন কৰি হেৰুৱা গীত মাতৰ কিছু আভাস",
+    "author": "ৰঞ্জনা বৰুৱা",
     "pages": "Original PDF pages 186–187",
     "pageStart": 186,
     "pageEnd": 187,
@@ -469,7 +520,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-52",
-    "title": "Contribution 52",
+    "title": "সংযোগৰ পৃথিৱীত বিচ্ছিন্ন মানুহ",
+    "author": "পৰিস্মিতা বুঢ়াগোহাঁই",
     "pages": "Original PDF pages 188–188",
     "pageStart": 188,
     "pageEnd": 188,
@@ -478,7 +530,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-53",
-    "title": "Contribution 53",
+    "title": "অতাত",
+    "author": "ৰেখামনি বৰুৱা",
     "pages": "Original PDF pages 189–189",
     "pageStart": 189,
     "pageEnd": 189,
@@ -487,7 +540,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-54",
-    "title": "Contribution 54",
+    "title": "বকুল ফুলৰ দৰে : সমকালীন সমাজ-বাস্তৱতাৰ এক সাহিত্যিক প্ৰতিফলন",
+    "author": "নাঙমু বুঢ়াগোহাঁই",
     "pages": "Original PDF pages 190–194",
     "pageStart": 190,
     "pageEnd": 194,
@@ -496,7 +550,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-55",
-    "title": "Contribution 55",
+    "title": "গতানুগতিকতাৰ বিপৰীতে নতুন চিন্তাৰ সমাহাৰেৰে পৰিচালক নানান পাচনিৰ ‘এন আৰ চি : নলপাৰাৰ ৰামচন্দ্ৰ’",
+    "author": "বিতু বুঢ়াগোহাঁই",
     "pages": "Original PDF pages 195–198",
     "pageStart": 195,
     "pageEnd": 198,
@@ -505,7 +560,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-56",
-    "title": "Contribution 56",
+    "title": "গ্ল’ভছেৰে বিশ্ব জয় কৰা সাহসী ছোৱালীজনী",
+    "author": "বিভূতি মহন",
     "pages": "Original PDF pages 199–201",
     "pageStart": 199,
     "pageEnd": 201,
@@ -514,7 +570,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-57",
-    "title": "Contribution 57",
+    "title": "খেল-ধেমালি আৰু শিশুৰ শৈশৱ : এক মনস্তাত্ত্বিক বিশ্লেষণ",
+    "author": "দিব্যজ্যোতি বৰুৱা",
     "pages": "Original PDF pages 202–206",
     "pageStart": 202,
     "pageEnd": 206,
@@ -523,7 +580,8 @@ window.ABHYUDAY_ITEMS=[
   },
   {
     "id": "article-58",
-    "title": "Contribution 58",
+    "title": "কটক, উৰিষ্যা অভিমুখে সৰ্বভাৰতীয় বহুভাষিক সাংস্কৃতিক যাত্ৰা (২০১৬ বৰ্ষ)",
+    "author": "নৰেশ্বৰ বৰুৱা",
     "pages": "Original PDF pages 207–210",
     "pageStart": 207,
     "pageEnd": 210,
